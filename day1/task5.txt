@@ -1,0 +1,6 @@
+Research Question
+Answer:
+
+Instagram is one company that uses Python in its production systems. It uses Python with the Django framework to manage its backend, handle user requests, and support its web services. Python helps Instagram maintain and improve its large-scale application.
+
+Source: Meta Official Engineering Blog – Writing and Linting Python at Scale
