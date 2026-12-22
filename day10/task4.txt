@@ -1,0 +1,11 @@
+# Read input.txt
+with open("input.txt", "r") as file:
+    content = file.read()
+
+# Write content into copy.txt
+with open("copy.txt", "w") as file:
+    file.write(content)
+
+    
+
+print("File copied successfully!")
