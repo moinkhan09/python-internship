@@ -1,0 +1,7 @@
+. What is the difference between a Client and a Server?
+
+A Client is a device or application that sends requests to get information or services. A Server receives those requests, processes them, and sends back a response.
+
+2. What does an HTTP GET request do?
+
+An HTTP GET request is used to retrieve data from a website or server. For example, when we open a website in a browser, it sends a GET request to the server to receive the webpage.
