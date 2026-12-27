@@ -1,0 +1,11 @@
+Q1. What is the purpose of a robots.txt file on a website?
+
+Answer:
+
+A robots.txt file tells web crawlers which pages or sections of a website they are allowed or not allowed to access. It helps website owners manage how bots crawl their websites.
+
+Q2. Why should you use time.sleep() when scraping multiple pages in a loop?
+
+Answer:
+
+We use time.sleep() to add a delay between requests. It helps reduce server load and prevents sending too many requests too quickly.
