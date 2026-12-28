@@ -1,0 +1,7 @@
+Q1. What does a web server do?
+
+A web server receives requests from users' browsers and sends back web pages or other information. It helps users access websites through the internet.
+
+Q2. What is the purpose of @app.route("/") in Flask?
+
+@app.route("/") defines the homepage URL of a Flask application. When someone visits the homepage, Flask runs the function connected to that route.
