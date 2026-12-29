@@ -1,0 +1,10 @@
+Q1. Why do we use HTML templates instead of raw HTML strings?
+
+Answer:
+We use HTML templates because they make our code cleaner and easier to manage. We can separate HTML design from Python logic and reuse the same template with different data.
+
+Q2. Difference between {{ variable }} and {% statement %}?
+
+Answer:
+- {{ variable }} is used to display dynamic values on an HTML page.
+- {% statement %} is used for programming logic such as if conditions, for loops, etc.
