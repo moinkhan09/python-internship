@@ -1,0 +1,25 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Online Course Aggregator</title>
+<h1>Online Course Aggregator</h1>
+
+<form>
+  <input name="q" value="{{ q }}" placeholder="Course name">
+  {% for name, values in options.items() %}
+    <select name="{{ name }}">
+      <option value="">All {{ name }}</option>
+      {% for v in values %}
+        <option value="{{ v }}" {% if request.args.get(name) == v %}selected{% endif %}>{{ v }}</option>
+      {% endfor %}
+    </select>
+  {% endfor %}
+<button>Search</button>
+<button formaction="/export">Download CSV</button></form>
+
+<p>{{ courses|length }} courses found. Confirm details on the provider's page.</p>
+
+{% for c in courses %}
+  <h3><a href="{{ c.course_url }}" target="_blank">{{ c.title }}</a></h3>
+  <p>{{ c.provider }} | {{ c.category }} | {{ c.duration }} | {{ c.price }}<br>
+  Last checked: {{ c.last_checked }} | <a href="{{ c.source_url }}">Source</a></p>
+{% endfor %}
